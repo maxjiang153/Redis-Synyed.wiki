@@ -1,6 +1,8 @@
 ###Synyed支持同步的Redis命令列表
 该命令集只针对增删改操作，查操作不涉及到数据同步
 
+注：版本列表测试与2.8.23版本，只有EVEL命令暂时不支持同步，其他命令均测试通过
+
 * [APPEND](http://redis.io/commands/append)
 * [BLPOP](http://redis.io/commands/blpop)
 * [BRPOP](http://redis.io/commands/brpop)
@@ -62,3 +64,13 @@
 * [SETRANGE](http://redis.io/commands/setrange)
 * [SINTERSTORE](http://redis.io/commands/sinterstore)
 * [SMOVE](http://redis.io/commands/smove)
+* [SPOP](http://redis.io/commands/spop)
+* [SREM](http://redis.io/commands/srem)
+* [SUNIONSTORE](http://redis.io/commands/sunionstore)
+* [ZADD](http://redis.io/commands/zadd)
+* [ZINTERSTORE](http://redis.io/commands/zinterstore)
+* [ZREM](http://redis.io/commands/zrem)
+* [ZREMRANGEBYLEX](http://redis.io/commands/zremrangebylex)
+* [ZREMRANGEBYRANK](http://redis.io/commands/zremrangebyrank)
+* [ZREMRANGEBYSCORE](http://redis.io/commands/zremrangebyscore)
+* [ZUNIONSTORE](http://redis.io/commands/zunionstore)
